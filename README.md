@@ -56,4 +56,3 @@ cd FrostVeil
 ## 📄 开源协议与素材声明 / License & Credits
 
 - 源代码采用 [MIT License](LICENSE) 开源。
-- **音频素材说明**：上传公开仓库前，请确认 `Resources/Sounds/` 下 10 个自然白噪音音频的免版税 / CC0 来源并在此补充致谢。
