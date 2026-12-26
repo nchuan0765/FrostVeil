@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Build & distribution artifacts (upload DMG/ZIP to GitHub Releases instead!)
+build/
+dist/
+.build/
+*.dmg
+*.zip
+*.app/
+
+# Xcode / SwiftPM
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
